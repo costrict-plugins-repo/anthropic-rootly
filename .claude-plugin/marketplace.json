@@ -1,0 +1,30 @@
+{
+  "name": "rootly-plugins",
+  "owner": {
+    "name": "Rootly AI Labs",
+    "email": "support@rootly.com"
+  },
+  "metadata": {
+    "description": "Official Rootly plugins for Claude Code",
+    "version": "2.2.5"
+  },
+  "plugins": [
+    {
+      "name": "rootly",
+      "source": "./",
+      "description": "Replaced by the new Rootly plugin (rootlyhq/agent-skills), which adds Rootly skills. This legacy version gets no more updates. In Claude Code: /plugin marketplace add rootlyhq/agent-skills, then /plugin install rootly@rootly-agent-skills.",
+      "version": "2.2.5",
+      "author": {
+        "name": "Rootly AI Labs"
+      },
+      "license": "Apache-2.0",
+      "keywords": [
+        "incident-management",
+        "on-call",
+        "sre",
+        "devops",
+        "rootly"
+      ]
+    }
+  ]
+}
